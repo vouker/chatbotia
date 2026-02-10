@@ -1,0 +1,56 @@
+<h1>TESTE</h1>
+{% extends "base.html" %}
+
+{% block content %}
+<h3 class="text-center mb-3">Atendimento Virtual 🛍️</h3>
+
+<div class="chat-box mb-3">
+
+    <div class="msg-bot">
+        <span>Olá! Seja bem-vindo à nossa loja 😊</span>
+    </div>
+
+    <div class="msg-user">
+        <span>Oi, gostaria de saber os preços</span>
+    </div>
+
+    <div class="msg-bot">
+        <span>Claro! Temos várias opções. O que você procura?</span>
+    </div>
+
+</div>
+
+<form>
+    <div class="input-group">
+        <input type="text" class="form-control" placeholder="Digite sua mensagem..." disabled>
+        <button class="btn btn-primary" disabled>Enviar</button>
+    </div>
+</form>
+
+<p class="text-muted mt-2 text-center">
+    (Chat ainda sem IA – apenas estrutura)
+</p>
+{% endblock %}
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Chatbot 🤖</h2>
+
+<form method="post">
+    <div class="mb-3">
+        <label class="form-label">Digite sua mensagem:</label>
+        <input type="text" name="mensagem" class="form-control" required>
+    </div>
+
+    <button class="btn btn-primary">Enviar</button>
+</form>
+
+{% if resposta %}
+<hr>
+<p><strong>Bot:</strong> {{ resposta }}</p>
+{% endif %}
+
+{% endblock %}
+(Chat ainda sem IA – apenas estrutura)
+
+
